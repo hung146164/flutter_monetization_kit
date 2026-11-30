@@ -1,0 +1,24 @@
+name: flutter_monetization_kit
+description: Plug-and-play Flutter Ads (Google AdMob + UMP) and IAP (Direct Store + RevenueCat) package with safe debug test IDs and Web/offline mocks.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+  flutter: '>=3.47.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^9.2.0
+  in_app_purchase: ^3.3.1
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+executables:
+  setup_monetization: setup_monetization

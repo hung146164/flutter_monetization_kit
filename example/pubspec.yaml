@@ -1,0 +1,23 @@
+name: monetization_example
+description: Minimal demo showing 5-minute plug-and-play Ads + IAP integration.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_monetization_kit:
+    path: ..
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  shared_preferences: ^2.5.6
+
+flutter:
+  uses-material-design: true

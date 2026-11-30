@@ -1,0 +1,32 @@
+{
+  "android": {
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "minSdk": 21
+  },
+  "ios": {
+    "appId": "ca-app-pub-3940256099942544~1458002511",
+    "attMessage": "This identifier will be used to deliver personalized ads to you.",
+    "skAdNetworkIds": [
+      "cstr6suwn9.skadnetwork"
+    ]
+  },
+  "products": [
+    {
+      "id": "remove_ads",
+      "type": "nonConsumable",
+      "title": "Remove Ads",
+      "fallbackPrice": "$2.99",
+      "grantsRemoveAds": true,
+      "grantsPro": true
+    },
+    {
+      "id": "vip_monthly",
+      "type": "subscription",
+      "title": "VIP Monthly",
+      "fallbackPrice": "$4.99 / mo",
+      "grantsRemoveAds": true,
+      "grantsPro": true,
+      "badge": "Popular"
+    }
+  ]
+}
